@@ -28,7 +28,7 @@
                         <div style="font-size: 1.5rem;">📞</div>
                         <div>
                             <h3 style="margin-bottom: 0.5rem; font-size: 1.1rem;">Teléfono</h3>
-                            <p style="color: var(--color-gray); margin: 0;">+54 351 551-5742</p>
+                            <p style="color: var(--color-gray); margin: 0;">{{ config('bakery.contact_phone') }}</p>
                         </div>
                     </div>
 
@@ -36,7 +36,7 @@
                         <div style="font-size: 1.5rem;">✉️</div>
                         <div>
                             <h3 style="margin-bottom: 0.5rem; font-size: 1.1rem;">Email</h3>
-                            <p style="color: var(--color-gray); margin: 0;">dulzurasurdicor@gmail.com</p>
+                            <p style="color: var(--color-gray); margin: 0;">{{ config('bakery.contact_email') }}</p>
                         </div>
                     </div>
 
@@ -56,7 +56,7 @@
                             <div style="display: flex; gap: 1.5rem; font-size: 1.8rem; margin-top: 0.5rem;">
                                 <a href="https://www.instagram.com/dulzurasurdicor/" target="_blank" title="Instagram" style="color: var(--color-primary);"><i class="fa-brands fa-instagram"></i></a>
                                 <a href="https://www.facebook.com/UrdiCor/" target="_blank" title="Facebook" style="color: var(--color-primary);"><i class="fa-brands fa-facebook"></i></a>
-                                <a href="https://wa.me/543515515742?text=Hola!%20Quisiera%20realizar%20un%20pedido%20o%20consulta.%20Me%20podr%C3%ADas%20dar%20m%C3%A1s%20informaci%C3%B3n?" target="_blank" title="WhatsApp" style="color: var(--color-primary);"><i class="fa-brands fa-whatsapp"></i></a>
+                                <a href="https://wa.me/{{ config('bakery.whatsapp_number') }}?text=Hola!%20Quisiera%20realizar%20un%20pedido%20o%20consulta.%20Me%20podr%C3%ADas%20dar%20m%C3%A1s%20informaci%C3%B3n?" target="_blank" title="WhatsApp" style="color: var(--color-primary);"><i class="fa-brands fa-whatsapp"></i></a>
                             </div>
                         </div>
                     </div>

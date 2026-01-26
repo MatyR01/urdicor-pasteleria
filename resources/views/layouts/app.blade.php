@@ -55,8 +55,8 @@
                 <div class="footer-section">
                     <h3>Contacto</h3>
                     <p>📍 Córdoba, Argentina</p>
-                    <p>📞 +54 351 551-5742</p>
-                    <p>✉️ dulzurasurdicor@gmail.com</p>
+                    <p>📞 {{ config('bakery.contact_phone') }}</p>
+                    <p>✉️ {{ config('bakery.contact_email') }}</p>
                     <p>🕐 Lun - Sáb: 9:00 - 19:00</p>
                 </div>
                 <div class="footer-section">
@@ -69,7 +69,7 @@
                         <i class="fa-brands fa-facebook"></i>
                         <span>Facebook</span>
                     </a>
-                    <a href="https://wa.me/543515515742?text=Hola!%20Quisiera%20realizar%20un%20pedido%20o%20consulta.%20Me%20podr%C3%ADas%20dar%20m%C3%A1s%20informaci%C3%B3n?" target="_blank" class="social-item">
+                    <a href="https://wa.me/{{ config('bakery.whatsapp_number') }}?text=Hola!%20Quisiera%20realizar%20un%20pedido%20o%20consulta.%20Me%20podr%C3%ADas%20dar%20m%C3%A1s%20informaci%C3%B3n?" target="_blank" class="social-item">
                         <i class="fa-brands fa-whatsapp"></i>
                         <span>WhatsApp</span>
                     </a>

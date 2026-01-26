@@ -81,7 +81,7 @@
                 <div class="form-group">
                     <label class="form-label" for="cliente_telefono">Teléfono *</label>
                     <input type="tel" name="cliente_telefono" id="cliente_telefono" class="form-control" 
-                           value="{{ old('cliente_telefono') }}" placeholder="+54 351 551-5742" required>
+                           value="{{ old('cliente_telefono') }}" placeholder="{{ config('bakery.contact_phone') }}" required>
                     @error('cliente_telefono')
                         <span style="color: #DC3545; font-size: 0.875rem;">{{ $message }}</span>
                     @enderror
